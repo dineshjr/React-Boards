@@ -1,0 +1,89 @@
+:root {
+  /* Colors — dark industrial theme */
+  --bg-base: #0d0d0f;
+  --bg-surface: #141416;
+  --bg-raised: #1c1c20;
+  --bg-overlay: #242428;
+  --bg-hover: #2a2a2f;
+
+  --border-subtle: #2a2a2f;
+  --border-default: #38383f;
+  --border-strong: #505058;
+
+  --text-primary: #f0f0f2;
+  --text-secondary: #9999a8;
+  --text-muted: #55555f;
+  --text-inverse: #0d0d0f;
+
+  /* Accent — amber/gold */
+  --accent: #e8a020;
+  --accent-dim: #a06a10;
+  --accent-glow: rgba(232, 160, 32, 0.15);
+  --accent-text: #fbbf24;
+
+  /* Status colors */
+  --status-backlog: #4a6fa5;
+  --status-backlog-bg: rgba(74, 111, 165, 0.12);
+  --status-inprogress: #e8a020;
+  --status-inprogress-bg: rgba(232, 160, 32, 0.12);
+  --status-done: #36a867;
+  --status-done-bg: rgba(54, 168, 103, 0.12);
+
+  /* Priority colors */
+  --priority-low: #4a6fa5;
+  --priority-low-bg: rgba(74, 111, 165, 0.12);
+  --priority-medium: #d97706;
+  --priority-medium-bg: rgba(217, 119, 6, 0.12);
+  --priority-high: #dc2626;
+  --priority-high-bg: rgba(220, 38, 38, 0.12);
+
+  /* Feedback */
+  --success: #36a867;
+  --success-bg: rgba(54, 168, 103, 0.12);
+  --error: #ef4444;
+  --error-bg: rgba(239, 68, 68, 0.12);
+  --warning: #f59e0b;
+  --warning-bg: rgba(245, 158, 11, 0.12);
+  --info: #3b82f6;
+  --info-bg: rgba(59, 130, 246, 0.12);
+
+  /* Typography */
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+  --shadow-accent: 0 0 20px rgba(232, 160, 32, 0.2);
+
+  /* Transitions */
+  --transition-fast: 120ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Z-index */
+  --z-dropdown: 100;
+  --z-modal-backdrop: 200;
+  --z-modal: 201;
+  --z-toast: 300;
+}
